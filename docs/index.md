@@ -1,4 +1,4 @@
-# Estudios de vivienda: Colombia — Aptología (615 estudios)
+# Estudios de vivienda: Colombia — Aptología (616 estudios)
 
 Estudios originales con datos abiertos (CC BY 4.0) de Aptología. Cada ficha enlaza al estudio completo, con CSV y JSON descargables.
 
@@ -529,6 +529,7 @@ Estudios originales con datos abiertos (CC BY 4.0) de Aptología. Cada ficha enl
 - [Arriendo en Prado, Medellín (Colombia): precio mediano $ 3.280.000 al mes y $ 54.552 por m² (diciembre de 2026)](indice-precios-arriendo-prado-medellin-colombia.md) — estudio: <https://www.aptologia.com/estudios/indice-precios-arriendo-prado-medellin-colombia>
 - [Arriendo en Puerto-colombia (Colombia) por tamaño: el m² cuesta $ 41.250 en menos de 40 m² y $ 34.632 en 150 m² o más (diciembre de 2026)](precio-por-tamano-arriendo-puerto-colombia-colombia.md) — estudio: <https://www.aptologia.com/estudios/precio-por-tamano-arriendo-puerto-colombia-colombia>
 - [Arriendo en Recodo-del-country, Bogotá (Colombia): precio mediano $ 5.785.000 al mes y $ 77.611 por m² (diciembre de 2026)](indice-precios-arriendo-recodo-del-country-bogota-colombia.md) — estudio: <https://www.aptologia.com/estudios/indice-precios-arriendo-recodo-del-country-bogota-colombia>
+- [Arriendo en Rosales, Medellín (Colombia): la administración suma $ 662.500 al mes, el 10,3 % del arriendo (diciembre de 2026)](costo-administracion-arriendo-rosales-medellin-colombia.md) — estudio: <https://www.aptologia.com/estudios/costo-administracion-arriendo-rosales-medellin-colombia>
 - [Arriendo en San-cipriano, Bogotá (Colombia): precio mediano $ 3.117.500 al mes y $ 45.123 por m² (diciembre de 2026)](indice-precios-arriendo-san-cipriano-bogota-colombia.md) — estudio: <https://www.aptologia.com/estudios/indice-precios-arriendo-san-cipriano-bogota-colombia>
 - [Arriendo en San-francisco (Colombia) por tamaño: el m² cuesta $ 29.585 en menos de 40 m² y $ 22.822 en 150 m² o más (diciembre de 2026)](precio-por-tamano-arriendo-san-francisco-colombia.md) — estudio: <https://www.aptologia.com/estudios/precio-por-tamano-arriendo-san-francisco-colombia>
 - [Arriendo en San-jose-de-usaquen, Bogotá (Colombia): precio mediano $ 4.485.000 al mes y $ 60.619 por m² (diciembre de 2026)](indice-precios-arriendo-san-jose-de-usaquen-bogota-colombia.md) — estudio: <https://www.aptologia.com/estudios/indice-precios-arriendo-san-jose-de-usaquen-bogota-colombia>
