@@ -1,4 +1,4 @@
-# Estudios de vivienda: Colombia — Aptología (976 estudios)
+# Estudios de vivienda: Colombia — Aptología (978 estudios)
 
 Estudios originales con datos abiertos (CC BY 4.0) de Aptología. Cada ficha enlaza al estudio completo, con CSV y JSON descargables.
 
@@ -900,6 +900,7 @@ Estudios originales con datos abiertos (CC BY 4.0) de Aptología. Cada ficha enl
 - [Venta en Barranquilla (Colombia) vs Paraná (Argentina): Barranquilla (Colombia) es 2,2 veces más cara en dólares (diciembre de 2026)](comparar-venta-barranquilla-co-vs-parana-ar.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-barranquilla-co-vs-parana-ar>
 - [Venta en Barranquilla (Colombia) vs Santa Cruz de la Sierra (Bolivia): Barranquilla (Colombia) es 1,2 veces más cara en dólares (diciembre de 2026)](comparar-venta-barranquilla-co-vs-santa-cruz-de-la-sierra-bo.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-barranquilla-co-vs-santa-cruz-de-la-sierra-bo>
 - [Venta en Barranquilla (Colombia) vs Santos (Brasil): Barranquilla (Colombia) es 1,2 veces más cara en dólares (diciembre de 2026)](comparar-venta-barranquilla-co-vs-santos-br.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-barranquilla-co-vs-santos-br>
+- [Venta en Barranquilla (Colombia) vs Villeurbanne (Francia): Villeurbanne (Francia) es 1,6 veces más cara en dólares (diciembre de 2026)](comparar-venta-barranquilla-co-vs-villeurbanne-fr.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-barranquilla-co-vs-villeurbanne-fr>
 - [Venta en Barranquilla (Colombia): con piscina el m² cuesta 9,4 % más (diciembre de 2026)](prima-piscina-venta-barranquilla-colombia.md) — estudio: <https://www.aptologia.com/estudios/prima-piscina-venta-barranquilla-colombia>
 - [Venta en Bogotá (Colombia) vs Câmara de Lobos (Portugal): Câmara de Lobos (Portugal) es 3,8 veces más cara en dólares (diciembre de 2026)](comparar-venta-bogota-co-vs-camara-de-lobos-pt.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-bogota-co-vs-camara-de-lobos-pt>
 - [Venta en Bogotá (Colombia) vs Espinho (Portugal): Espinho (Portugal) es 3,6 veces más cara en dólares (diciembre de 2026)](comparar-venta-bogota-co-vs-espinho-pt.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-bogota-co-vs-espinho-pt>
@@ -931,6 +932,7 @@ Estudios originales con datos abiertos (CC BY 4.0) de Aptología. Cada ficha enl
 - [Venta en Cali (Colombia) vs San Bernardo (Argentina): Cali (Colombia) es 2,3 veces más cara en dólares (diciembre de 2026)](comparar-venta-cali-co-vs-san-bernardo-ar.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-cali-co-vs-san-bernardo-ar>
 - [Venta en Cali (Colombia): con terraza el m² cuesta 9,2 % más (diciembre de 2026)](prima-terraza-venta-cali-colombia.md) — estudio: <https://www.aptologia.com/estudios/prima-terraza-venta-cali-colombia>
 - [Venta en Chía (Colombia) vs Funchal (Portugal): Funchal (Portugal) es 4,5 veces más cara en dólares (diciembre de 2026)](comparar-venta-chia-co-vs-funchal-pt.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-chia-co-vs-funchal-pt>
+- [Venta en Chía (Colombia) vs Jaraguá do Sul (Brasil): Chía (Colombia) es 1,4 veces más cara en dólares (diciembre de 2026)](comparar-venta-chia-co-vs-jaragua-do-sul-br.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-chia-co-vs-jaragua-do-sul-br>
 - [Venta en Chía (Colombia) vs Pouso Alegre (Brasil): Chía (Colombia) es 1,8 veces más cara en dólares (diciembre de 2026)](comparar-venta-chia-co-vs-pouso-alegre-br.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-chia-co-vs-pouso-alegre-br>
 - [Venta en Chía (Colombia) vs Punilla (Argentina): Chía (Colombia) es 2,0 veces más cara en dólares (diciembre de 2026)](comparar-venta-chia-co-vs-punilla-ar.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-chia-co-vs-punilla-ar>
 - [Venta en Chía (Colombia) vs San Martin de los Andes (Argentina): San Martin de los Andes (Argentina) es 1,4 veces más cara en dólares (diciembre de 2026)](comparar-venta-chia-co-vs-san-martin-de-los-andes-ar.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-chia-co-vs-san-martin-de-los-andes-ar>
