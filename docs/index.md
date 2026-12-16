@@ -1,4 +1,4 @@
-# Estudios de vivienda: Colombia — Aptología (1592 estudios)
+# Estudios de vivienda: Colombia — Aptología (1593 estudios)
 
 Estudios originales con datos abiertos (CC BY 4.0) de Aptología. Cada ficha enlaza al estudio completo, con CSV y JSON descargables.
 
@@ -1024,6 +1024,7 @@ Estudios originales con datos abiertos (CC BY 4.0) de Aptología. Cada ficha enl
 - [Venta en Bucaramanga (Colombia) vs General San Martín (Argentina): Bucaramanga (Colombia) es 1,5 veces más cara en dólares (diciembre de 2026)](comparar-venta-bucaramanga-co-vs-general-san-martin-ar.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-bucaramanga-co-vs-general-san-martin-ar>
 - [Venta en Bucaramanga (Colombia) vs Montijo (Portugal): Montijo (Portugal) es 3,9 veces más cara en dólares (diciembre de 2026)](comparar-venta-bucaramanga-co-vs-montijo-pt.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-bucaramanga-co-vs-montijo-pt>
 - [Venta en Bucaramanga (Colombia) vs Porto Alegre (Brasil): Bucaramanga (Colombia) es 1,2 veces más cara en dólares (diciembre de 2026)](comparar-venta-bucaramanga-co-vs-porto-alegre-br.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-bucaramanga-co-vs-porto-alegre-br>
+- [Venta en Bucaramanga (Colombia) vs Praia Grande (Brasil): Bucaramanga (Colombia) es 1,8 veces más cara en dólares (diciembre de 2026)](comparar-venta-bucaramanga-co-vs-praia-grande-br.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-bucaramanga-co-vs-praia-grande-br>
 - [Venta en Bucaramanga (Colombia) vs Prince George (Canadá): Prince George (Canadá) es 2,6 veces más cara en dólares (diciembre de 2026)](comparar-venta-bucaramanga-co-vs-prince-george-ca.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-bucaramanga-co-vs-prince-george-ca>
 - [Venta en Bucaramanga (Colombia) vs Regina (Canadá): Regina (Canadá) es 1,7 veces más cara en dólares (diciembre de 2026)](comparar-venta-bucaramanga-co-vs-regina-ca.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-bucaramanga-co-vs-regina-ca>
 - [Venta en Bucaramanga (Colombia) vs Salamanca (España): Salamanca (España) es 2,0 veces más cara en dólares (diciembre de 2026)](comparar-venta-bucaramanga-co-vs-salamanca-es.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-bucaramanga-co-vs-salamanca-es>
